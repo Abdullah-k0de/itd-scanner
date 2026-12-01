@@ -1,0 +1,70 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# C extensions
+*.so
+
+# Distribution / packaging
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# Virtual environments
+venv*/
+env*/
+ENV*/
+
+# Pytest / type checkers / linters / coverage
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Local data backups / large scratch files
+*.csv_backup
+*_backup.csv
+
+experiments/PHASE2_RESULTS_EXPLANATION.md
+experiments/PHASE4_RESULTS_EXPLANATION.md
+experiments/COMPLETE_RESEARCH_GUIDE.md
+
+To Do.txt
+
+# Course presentation deliverables (private, not part of the tool release)
+presentation/
+
+# LaTeX build artifacts
+*.aux
+*.bbl
+*.blg
+*.log
+*.out
+*.synctex.gz
+*.fdb_latexmk
+*.fls
+
+# OS / editor artifacts
+.DS_Store
+Thumbs.db
+desktop.ini
+~$*
+.vscode/
+.idea/

@@ -1,0 +1,7 @@
+ITD Category,Verified Instances (itd-scanner),itd-scanner Coverage (%),dslinter Flagged (Count),dslinter Coverage (%),pandas-vet Any Flag (%),pandas-vet Non-PD901 Count,pandas-vet True API Coverage (%),perflint Generic Loop Flag (%),perflint DS Vectorization Rules (%),Existing DS Linter Blind Spot (%)
+Collection Choker,565,100.0,0,0.0,10.8,18,3.2,85.1,0.0,96.8
+DIY Wheel,366,100.0,0,0.0,9.3,11,3.0,84.4,0.0,97.0
+Math Looper,253,100.0,0,0.0,7.1,7,2.8,85.0,0.0,97.2
+String Masher,110,100.0,0,0.0,8.2,2,1.8,95.5,0.0,98.2
+RAM Hog,3,100.0,0,0.0,0.0,0,0.0,66.7,0.0,100.0
+Any ITD Pattern (Overall),731,100.0,0,0.0,9.4,21,2.9,84.1,0.0,97.1
